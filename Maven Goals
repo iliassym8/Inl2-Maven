@@ -1,0 +1,25 @@
+# Maven Kommandos – Library Project
+
+1. Compile
+mvn compile
+Compiles the Java source code in the project.
+
+2. Clean
+mvn clean
+Deletes the generated `target` directory, including compiled class files and other generated build files.
+
+3. Javadoc
+mvn javadoc:javadoc
+Generates HTML documentation for the project's Java classes and methods.
+
+4. Test
+mvn test
+Runs the project's JUnit 6 tests to verify that the code works correctly.
+
+5. Package
+mvn package
+Compiles the project, runs the tests and packages the application into a JAR file.
+
+6. Run the JAR
+java -jar target/library-1.0-SNAPSHOT.jar
+Executes the generated JAR file using the Java runtime.

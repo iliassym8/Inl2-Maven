@@ -1,0 +1,47 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+-source
+'25'
+-sourcepath
+'/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'library 1.0-SNAPSHOT API'
+-notimestamp
+-use
+-version
+-windowtitle
+'library 1.0-SNAPSHOT API'
+ui
+utilities
+model
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/src/main/java = 1795543048000
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/tag-search-index.js = 1795543752619
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/overview-tree.html = 1795543752610
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/module-search-index.js = 1795543752618
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/index.html = 1795543752611
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/package-search-index.js = 1795543752619
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/serialized-form.html = 1795543752591
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/index-all.html = 1795543752626
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/allpackages-index.html = 1795543752618
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/member-search-index.js = 1795543752619
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/overview-summary.html = 1795543752627
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/help-doc.html = 1795543752629
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/element-list = 1795543752575
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/search.html = 1795543752627
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/allclasses-index.html = 1795543752617
+/Users/admin/Desktop/YRGO/UV sync GD/IntelliJ Exercises/Inl2 UV/library/target/reports/apidocs/type-search-index.js = 1795543752619
